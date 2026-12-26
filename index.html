@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no"
+    />
+    <title>Cliff Courier</title>
+    <script type="module" crossorigin src="./assets/index-7H5HgdPd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CzY-LYdg.css">
+  </head>
+  <body>
+    <aside id="boot" role="status">
+      <div class="gantry">
+        <div class="sign">
+          <div class="title">Cliff Courier</div>
+          <ul>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M12 2 3 12h6v10h6V12h6z" /></svg
+              ><span>Green Valley</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24">
+                <path
+                  d="M5 22V13a4 4 0 0 1 4-4h4V4l8 7.5-8 7.5V14H9.5v8z"
+                /></svg
+              ><span>Monsoon Pass</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24">
+                <path
+                  d="M5 22V13a4 4 0 0 1 4-4h4V4l8 7.5-8 7.5V14H9.5v8z"
+                /></svg
+              ><span>Frozen Peaks</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="loading-bar"><i></i></div>
+      <p class="loading">Loading mountain road…</p>
+    </aside>
+    <header>
+      <b id="count"></b>
+      <div>
+        <strong id="name"></strong>
+        <div id="course">
+          <div id="line"><div id="fill"></div></div>
+          <em id="par" data-icon="star" hidden><span></span></em>
+        </div>
+      </div>
+    </header>
+    <nav aria-label="Driving tools">
+      <button
+        id="mapButton"
+        aria-label="Map"
+        title="Map (N)"
+        data-icon="map"
+      ></button>
+      <button
+        id="sound"
+        aria-label="Sound"
+        aria-pressed="true"
+        title="Sound (M)"
+      >
+        <span data-icon="sound"></span><span data-icon="mute"></span>
+      </button>
+      <button
+        id="camera"
+        aria-label="Change camera"
+        title="Camera (C)"
+        data-icon="camera"
+      ></button>
+      <button
+        id="pause"
+        aria-label="Pause"
+        title="Pause (Esc)"
+        data-icon="pause"
+      ></button>
+    </nav>
+    <div id="goal">
+      <b data-icon="up"></b><strong></strong><span></span>
+      <em id="timer" data-icon="clock" hidden><span></span></em>
+    </div>
+    <div id="passage" aria-hidden="true">
+      <div>
+        <b data-icon="up"></b>
+        <p><strong></strong><span></span></p>
+      </div>
+    </div>
+    <div id="hint" hidden></div>
+    <div id="unload" data-icon="crate" hidden><i></i></div>
+    <div id="health" role="img">
+      <div data-icon="truck"><i></i></div>
+      <div id="load"><i></i></div>
+    </div>
+    <button id="skip" hidden>End replay</button>
+    <aside id="timeline" hidden>
+      <input type="range" aria-label="Replay timeline" step="0.001" />
+      <button>Camera</button>
+      <select aria-label="Replay speed">
+        <option value="0">Paused</option>
+        <option value="0.25">¼ speed</option>
+        <option value="0.55">Slow</option>
+        <option value="1">Real time</option>
+      </select>
+      <div></div>
+    </aside>
+    <div id="storage" role="status"></div>
+    <div id="notice"></div>
+    <div id="boosts">
+      <i data-icon="shield" hidden></i><i data-icon="magnet" hidden></i
+      ><i data-icon="payday" hidden></i><i data-icon="turbo" hidden></i>
+    </div>
+    <p id="waybill" hidden><b></b><span></span></p>
+    <footer>
+      <div id="speed"><strong>0</strong><small>km/h</small></div>
+      <div id="purse" data-icon="coin" hidden><span>0</span><b>×1</b></div>
+      <div id="keys">
+        <kbd>W</kbd><kbd>S</kbd><span>Drive</span> <kbd>A</kbd><kbd>D</kbd
+        ><span>Steer</span> <kbd>F</kbd><span>Recover</span> <kbd>R</kbd
+        ><span>Retry</span>
+      </div>
+      <button
+        id="horn"
+        aria-label="Horn"
+        title="Horn (H)"
+        data-icon="horn"
+      ></button>
+      <button id="cargo"><kbd>Space</kbd><span></span></button>
+    </footer>
+    <div id="touch">
+      <button data-k="left" aria-label="Steer left" data-icon="left"></button>
+      <button
+        data-k="right"
+        aria-label="Steer right"
+        data-icon="right"
+      ></button>
+      <button data-k="down" aria-label="Brake"><span>Brake</span></button>
+      <button data-k="up" aria-label="Drive"><span>Drive</span></button>
+    </div>
+    <dialog id="menu">
+      <div class="sign">
+        <b class="shield"></b>
+        <h1></h1>
+      </div>
+      <p id="message"></p>
+      <ul id="flags"></ul>
+      <div id="dispatch" hidden>
+        <ol id="award"></ol>
+        <div id="pay" data-icon="coin"><strong></strong></div>
+        <p id="unlock"></p>
+        <div id="route-meter">
+          <span></span>
+          <div></div>
+        </div>
+      </div>
+      <dl id="facts"></dl>
+      <button id="resume"><span></span></button>
+      <p id="ahead"></p>
+      <div id="perks" hidden>
+        <button id="offer"></button>
+        <button id="double" data-icon="video"><span></span></button>
+        <p role="status"></p>
+      </div>
+      <div id="help" hidden>
+        <button id="easier"><span>Try with easier driving</span></button>
+        <button id="pass" data-icon="video">
+          <span>Watch a video to skip this route</span>
+        </button>
+      </div>
+      <div id="actions">
+        <button id="reset" data-icon="retry"><span>Restart</span></button>
+        <button id="rescue" data-icon="truck"><span>Recover</span></button>
+        <button id="replay" data-icon="film" hidden><span>Replay</span></button>
+        <button
+          id="options"
+          data-icon="gear"
+          hidden
+          aria-expanded="false"
+          aria-controls="extras"
+        >
+          <span>More options</span>
+        </button>
+      </div>
+      <div id="extras">
+        <dl id="fare"></dl>
+        <div id="share" hidden>
+          <label
+            ><span>Challenge a friend with this code</span>
+            <input readonly aria-label="Challenge code" /></label
+          ><button id="card">Save result card</button>
+        </div>
+        <button id="record" hidden>Record drive</button>
+        <section></section>
+        <details id="saves"></details>
+      </div>
+    </dialog>
+    <dialog id="journey"></dialog>
+  </body>
+</html>
